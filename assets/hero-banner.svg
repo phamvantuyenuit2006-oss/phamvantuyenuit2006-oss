@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" fill="none">
+  <defs>
+    <!-- Base Canvas Gradient -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050814"/>
+      <stop offset="50%" stop-color="#0A1024"/>
+      <stop offset="100%" stop-color="#070B1A"/>
+    </linearGradient>
+
+    <!-- Border Gradient -->
+    <linearGradient id="borderGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <!-- Title Text Gradient -->
+    <linearGradient id="titleGrad" x1="64" y1="90" x2="540" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="65%" stop-color="#E0F2FE"/>
+      <stop offset="100%" stop-color="#7DD3FC"/>
+    </linearGradient>
+
+    <!-- Accent Line Gradient -->
+    <linearGradient id="accentLine" x1="64" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Ambient Glows -->
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.30"/>
+      <stop offset="60%" stop-color="#8B5CF6" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glowEmerald" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Core Node Gradient -->
+    <radialGradient id="coreNodeGrad" cx="0.35" cy="0.3" r="0.7">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </radialGradient>
+
+    <!-- Subtle Dot Pattern -->
+    <pattern id="dotGrid" x="0" y="0" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.16"/>
+    </pattern>
+
+    <!-- Soft Glow Filter -->
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <!-- Clip Rounded Canvas -->
+    <clipPath id="canvasClip">
+      <rect x="1" y="1" width="1198" height="318" rx="18"/>
+    </clipPath>
+
+    <!-- Edge Paths for Animated Pulses -->
+    <path id="edgePlan" d="M 960 160 Q 875 110 818 88"/>
+    <path id="edgeRag" d="M 960 160 Q 1045 105 1102 82"/>
+    <path id="edgeTools" d="M 960 160 Q 1055 162 1126 164"/>
+    <path id="edgeVision" d="M 960 160 Q 1040 218 1094 244"/>
+    <path id="edgeGuard" d="M 960 160 Q 875 215 812 238"/>
+    <path id="edgeLoop1" d="M 818 88 Q 960 36 1102 82"/>
+    <path id="edgeLoop2" d="M 812 238 Q 955 290 1094 244"/>
+  </defs>
+
+  <style>
+    .font-sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+    @keyframes pulseRing {
+      0%, 100% { opacity: 0.25; transform: scale(1); }
+      50% { opacity: 0.65; transform: scale(1.06); }
+    }
+    @keyframes blinkDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .pulse-ring { transform-origin: 960px 160px; animation: pulseRing 3.6s ease-in-out infinite; }
+    .pulse-ring-outer { transform-origin: 960px 160px; animation: pulseRing 3.6s ease-in-out 1.2s infinite; }
+    .live-dot { animation: blinkDot 1.8s ease-in-out infinite; }
+  </style>
+
+  <!-- Clipped Canvas -->
+  <g clip-path="url(#canvasClip)">
+    <rect width="1200" height="320" fill="url(#bgGrad)"/>
+    <rect width="1200" height="320" fill="url(#dotGrid)"/>
+
+    <!-- Ambient Orbs -->
+    <circle cx="960" cy="160" r="240" fill="url(#glowViolet)"/>
+    <circle cx="200" cy="70" r="260" fill="url(#glowCyan)"/>
+    <circle cx="1110" cy="250" r="190" fill="url(#glowEmerald)"/>
+
+    <!-- Subtle Vertical Divider Glow -->
+    <line x1="742" y1="36" x2="742" y2="284" stroke="#38BDF8" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 6"/>
+
+    <!-- LEFT SECTION: IDENTITY & POSITIONING -->
+    <!-- Live Status Pill -->
+    <g transform="translate(64, 44)">
+      <rect x="0" y="0" width="322" height="28" rx="14" fill="#0F172A" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#10B981" class="live-dot" filter="url(#softGlow)"/>
+      <text x="30" y="18" class="font-mono" font-size="11.5" font-weight="600" fill="#7DD3FC" letter-spacing="1.2">AUTONOMOUS AI &amp; AGENT ARCHITECT</text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="64" y="138" class="font-sans" font-size="52" font-weight="800" fill="url(#titleGrad)" letter-spacing="-0.8">Pham Van Tuyen</text>
+
+    <!-- Accent Gradient Rule -->
+    <rect x="64" y="156" width="360" height="3" rx="1.5" fill="url(#accentLine)"/>
+
+    <!-- Primary Tagline -->
+    <text x="64" y="192" class="font-sans" font-size="18.5" font-weight="500" fill="#CBD5E1">
+      AI Engineer  ·  Multi-Agent Systems  ·  Applied LLM &amp; Automation
+    </text>
+
+    <!-- Secondary Context -->
+    <text x="64" y="218" class="font-mono" font-size="12.5" fill="#94A3B8">
+      Designing production agentic pipelines, RAG reasoning &amp; multimodal intelligence
+    </text>
+
+    <!-- Capability Pills -->
+    <g transform="translate(64, 244)">
+      <!-- Pill 1 -->
+      <rect x="0" y="0" width="164" height="32" rx="8" fill="#0F172A" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.35"/>
+      <circle cx="16" cy="16" r="3.5" fill="#38BDF8"/>
+      <text x="28" y="20" class="font-mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Multi-Agent Core</text>
+
+      <!-- Pill 2 -->
+      <rect x="176" y="0" width="150" height="32" rx="8" fill="#0F172A" fill-opacity="0.9" stroke="#8B5CF6" stroke-opacity="0.35"/>
+      <circle cx="192" cy="16" r="3.5" fill="#A78BFA"/>
+      <text x="204" y="20" class="font-mono" font-size="11.5" font-weight="600" fill="#E2E8F0">RAG &amp; Reasoning</text>
+
+      <!-- Pill 3 -->
+      <rect x="338" y="0" width="144" height="32" rx="8" fill="#0F172A" fill-opacity="0.9" stroke="#10B981" stroke-opacity="0.35"/>
+      <circle cx="354" cy="16" r="3.5" fill="#34D399"/>
+      <text x="366" y="20" class="font-mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Multimodal CV</text>
+
+      <!-- Pill 4 -->
+      <rect x="494" y="0" width="148" height="32" rx="8" fill="#0F172A" fill-opacity="0.9" stroke="#F59E0B" stroke-opacity="0.35"/>
+      <circle cx="510" cy="16" r="3.5" fill="#FBBF24"/>
+      <text x="522" y="20" class="font-mono" font-size="11.5" font-weight="600" fill="#E2E8F0">Production AI</text>
+    </g>
+
+    <!-- RIGHT SECTION: LIVE MULTI-AGENT TOPOLOGY -->
+    <g>
+      <!-- Outer Orbital Rings -->
+      <circle cx="960" cy="160" r="118" stroke="#38BDF8" stroke-opacity="0.10" stroke-width="1" stroke-dasharray="4 6"/>
+      <circle cx="960" cy="160" r="76" stroke="#8B5CF6" stroke-opacity="0.22" stroke-width="1.2" class="pulse-ring-outer"/>
+      <circle cx="960" cy="160" r="52" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.4" class="pulse-ring"/>
+
+      <!-- Topology Edges -->
+      <use href="#edgePlan" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.6"/>
+      <use href="#edgeRag" stroke="#A78BFA" stroke-opacity="0.38" stroke-width="1.6"/>
+      <use href="#edgeTools" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.6"/>
+      <use href="#edgeVision" stroke="#34D399" stroke-opacity="0.38" stroke-width="1.6"/>
+      <use href="#edgeGuard" stroke="#FBBF24" stroke-opacity="0.38" stroke-width="1.6"/>
+      <use href="#edgeLoop1" stroke="#64748B" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="3 5"/>
+      <use href="#edgeLoop2" stroke="#64748B" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="3 5"/>
+
+      <!-- Animated Signal Pulses along Agent Edges -->
+      <circle r="3.2" fill="#38BDF8" filter="url(#softGlow)">
+        <animateMotion dur="2.6s" repeatCount="indefinite"><mpath href="#edgePlan"/></animateMotion>
+      </circle>
+      <circle r="3.2" fill="#A78BFA" filter="url(#softGlow)">
+        <animateMotion dur="3.0s" begin="0.5s" repeatCount="indefinite"><mpath href="#edgeRag"/></animateMotion>
+      </circle>
+      <circle r="3.2" fill="#7DD3FC" filter="url(#softGlow)">
+        <animateMotion dur="2.4s" begin="1.0s" repeatCount="indefinite"><mpath href="#edgeTools"/></animateMotion>
+      </circle>
+      <circle r="3.2" fill="#34D399" filter="url(#softGlow)">
+        <animateMotion dur="2.9s" begin="1.4s" repeatCount="indefinite"><mpath href="#edgeVision"/></animateMotion>
+      </circle>
+      <circle r="3.2" fill="#FBBF24" filter="url(#softGlow)">
+        <animateMotion dur="3.2s" begin="0.8s" repeatCount="indefinite"><mpath href="#edgeGuard"/></animateMotion>
+      </circle>
+
+      <!-- Central Orchestrator Node -->
+      <circle cx="960" cy="160" r="38" fill="url(#coreNodeGrad)" stroke="#7DD3FC" stroke-width="1.8" filter="url(#softGlow)"/>
+      <text x="960" y="157" text-anchor="middle" class="font-mono" font-size="11" font-weight="700" fill="#FFFFFF" letter-spacing="0.8">AGENT</text>
+      <text x="960" y="172" text-anchor="middle" class="font-mono" font-size="9.5" font-weight="600" fill="#BAE6FD" letter-spacing="0.6">CORE</text>
+
+      <!-- Satellite Node 1: PLANNER -->
+      <g transform="translate(818, 88)">
+        <rect x="-42" y="-18" width="84" height="36" rx="10" fill="#0B132B" stroke="#38BDF8" stroke-width="1.3"/>
+        <text x="0" y="-1" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#E0F2FE">PLANNER</text>
+        <text x="0" y="11" text-anchor="middle" class="font-mono" font-size="8.5" fill="#7DD3FC">Router</text>
+      </g>
+
+      <!-- Satellite Node 2: RAG -->
+      <g transform="translate(1102, 82)">
+        <rect x="-42" y="-18" width="84" height="36" rx="10" fill="#0B132B" stroke="#A78BFA" stroke-width="1.3"/>
+        <text x="0" y="-1" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#EDE9FE">MEMORY</text>
+        <text x="0" y="11" text-anchor="middle" class="font-mono" font-size="8.5" fill="#C4B5FD">RAG / KB</text>
+      </g>
+
+      <!-- Satellite Node 3: TOOLS -->
+      <g transform="translate(1126, 164)">
+        <rect x="-40" y="-18" width="80" height="36" rx="10" fill="#0B132B" stroke="#38BDF8" stroke-width="1.3"/>
+        <text x="0" y="-1" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#E0F2FE">TOOLS</text>
+        <text x="0" y="11" text-anchor="middle" class="font-mono" font-size="8.5" fill="#7DD3FC">MCP / API</text>
+      </g>
+
+      <!-- Satellite Node 4: VISION -->
+      <g transform="translate(1094, 244)">
+        <rect x="-44" y="-18" width="88" height="36" rx="10" fill="#0B132B" stroke="#34D399" stroke-width="1.3"/>
+        <text x="0" y="-1" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#D1FAE5">VISION</text>
+        <text x="0" y="11" text-anchor="middle" class="font-mono" font-size="8.5" fill="#6EE7B7">CV / Audio</text>
+      </g>
+
+      <!-- Satellite Node 5: GUARD -->
+      <g transform="translate(812, 238)">
+        <rect x="-44" y="-18" width="88" height="36" rx="10" fill="#0B132B" stroke="#FBBF24" stroke-width="1.3"/>
+        <text x="0" y="-1" text-anchor="middle" class="font-mono" font-size="10.5" font-weight="700" fill="#FEF3C7">GUARD</text>
+        <text x="0" y="11" text-anchor="middle" class="font-mono" font-size="8.5" fill="#FCD34D">Safety/XAI</text>
+      </g>
+
+      <!-- Topology Micro-Caption -->
+      <text x="960" y="302" text-anchor="middle" class="font-mono" font-size="9.5" fill="#64748B" letter-spacing="1.4">LIVE MULTI-AGENT ORCHESTRATION GRAPH</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="318" rx="18" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
