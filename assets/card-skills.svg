@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 212" width="442" height="212" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="442" y2="212" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B101E"/>
+      <stop offset="100%" stop-color="#0D1425"/>
+    </linearGradient>
+    <linearGradient id="topGlow" x1="24" y1="0" x2="260" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orb" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#FBBF24" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="clip">
+      <rect x="1" y="1" width="440" height="210" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .s { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .m { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="442" height="212" fill="url(#bg)"/>
+    <circle cx="400" cy="24" r="110" fill="url(#orb)"/>
+    <rect x="24" y="1" width="220" height="2" fill="url(#topGlow)"/>
+
+    <!-- Icon Badge -->
+    <rect x="24" y="22" width="38" height="38" rx="10" fill="#451A03" fill-opacity="0.55" stroke="#FBBF24" stroke-opacity="0.45" stroke-width="1.1"/>
+    <g transform="translate(31, 29)">
+      <path d="M8 7l-4 5 4 5M16 7l4 5-4 5M13.5 5l-3 14" stroke="#FBBF24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Category + Title -->
+    <text x="74" y="34" class="m" font-size="9.5" font-weight="700" fill="#FBBF24" letter-spacing="1.1">AGENT TOOLING &amp; ML LAB</text>
+    <text x="74" y="55" class="s" font-size="18" font-weight="800" fill="#F8FAFC">Agent Skills &amp; ML Lab</text>
+
+    <!-- Top Right Arrow -->
+    <g transform="translate(396, 26)" opacity="0.75">
+      <rect x="0" y="0" width="24" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <path d="M8.5 15.5L15.5 8.5M10 8.5h5.5V14" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Subtitle -->
+    <text x="24" y="83" class="s" font-size="12.5" font-weight="600" fill="#CBD5E1">Modular Skills, Tooling &amp; Notebooks</text>
+
+    <!-- Description -->
+    <text x="24" y="108" class="s" font-size="12" fill="#94A3B8">Reusable AI Agent skill modules (claude-skills-main, Skills),</text>
+    <text x="24" y="126" class="s" font-size="12" fill="#94A3B8">automated developer workflows, multilingual dubbing tools</text>
+    <text x="24" y="144" class="s" font-size="12" fill="#94A3B8">&amp; foundational Machine Learning research notebooks.</text>
+
+    <!-- Tech Tags -->
+    
+      <rect x="24" y="170" width="96" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="72" y="185.5" text-anchor="middle" class="m" font-size="10" font-weight="600" fill="#CBD5E1">Agent Skills</text>
+    
+      <rect x="128" y="170" width="102" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="179" y="185.5" text-anchor="middle" class="m" font-size="10" font-weight="600" fill="#CBD5E1">MCP Workflows</text>
+    
+      <rect x="238" y="170" width="83" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="279.5" y="185.5" text-anchor="middle" class="m" font-size="10" font-weight="600" fill="#CBD5E1">Jupyter ML</text>
+    
+      <rect x="329" y="170" width="83" height="24" rx="6" fill="#0F172A" stroke="#1E293B" stroke-width="1"/>
+      <text x="370.5" y="185.5" text-anchor="middle" class="m" font-size="10" font-weight="600" fill="#CBD5E1">Automation</text>
+    
+  </g>
+
+  <rect x="1" y="1" width="440" height="210" rx="14" stroke="#1E293B" stroke-width="1.2"/>
+</svg>
